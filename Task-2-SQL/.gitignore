@@ -1,0 +1,9 @@
+# SQL Server backup files
+*.bak
+*.trn
+
+# Log files
+*.log
+
+# Temporary files
+*.tm
