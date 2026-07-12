@@ -24,6 +24,7 @@ The objective is to perform Exploratory Data Analysis (EDA) on the Supermarket S
 
 ```
 apexplanet-data-analytics/
+|--=analytics
 ├── data/
 │   ├── raw/
 │   └── processed/
