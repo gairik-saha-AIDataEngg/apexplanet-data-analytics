@@ -28,11 +28,13 @@ apexplanet-data-analytics/
 │   ├── raw/
 │   └── processed/
 ├── notebooks/
+│   └── EDA.ipynb
 ├── scripts/
 ├── dashboards/
 ├── reports/
 ├── README.md
-└── requirements.txt
+├── requirements.txt
+└── .gitignore
 ```
 
 ## Tasks Performed
