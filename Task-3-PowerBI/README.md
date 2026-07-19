@@ -74,6 +74,7 @@ The dataset contains information such as:
 
 ## Project Structure
 
+```text
 Task-3-PowerBI/
 ├── dashboard/
 │   └── Supermarket_Dashboard.pbix
@@ -82,7 +83,7 @@ Task-3-PowerBI/
 ├── screenshots/
 ├── README.md
 └── .gitignore
-
+```
 ---
 
 ## Business Insights
@@ -157,6 +158,7 @@ This project is part of **Task 3** of the ApexPlanet Data Analytics Internship. 
 
 ## Project Structure
 
+```text
 Python-Visualization/
 ├── notebooks/
 │   └── Advanced_Visualization.ipynb
@@ -165,7 +167,7 @@ Python-Visualization/
 │   ├── interactive_bar_chart.html
 │   ├── interactive_scatter_plot.html
 │   └── interactive_dashboard.html
-
+```
 ---
 
 ## Key Insights
@@ -202,6 +204,7 @@ This project demonstrates advanced data visualization techniques using Seaborn a
 
 #### Overall Project Structure
 
+```text
 Task-3-PowerBI/
 │
 ├── dashboard/
@@ -218,7 +221,7 @@ Task-3-PowerBI/
 ├── screenshots/
 ├── README.md
 ├── .gitignore
-
+```
 ---
 
 ## Author
