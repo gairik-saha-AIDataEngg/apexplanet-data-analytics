@@ -1,0 +1,94 @@
+\documentclass[12pt,a4paper]{report}
+
+% ------------------------------------------------
+% Packages
+% ------------------------------------------------
+\usepackage[a4paper,margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{float}
+\usepackage{setspace}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{fancyhdr}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{amsmath}
+\usepackage{listings}
+\usepackage{longtable}
+
+% ------------------------------------------------
+% Hyperlinks
+% ------------------------------------------------
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue,
+    urlcolor=blue,
+    citecolor=blue
+}
+
+% ------------------------------------------------
+% Line Spacing
+% ------------------------------------------------
+\onehalfspacing
+
+% ------------------------------------------------
+% Header & Footer
+% ------------------------------------------------
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{ApexPlanet Data Analytics Internship}
+\fancyhead[R]{Final Project Report}
+\fancyfoot[C]{\thepage}
+
+% ------------------------------------------------
+% Chapter Formatting
+% ------------------------------------------------
+\titleformat{\chapter}
+{\Huge\bfseries\color{blue}}
+{\thechapter.}
+{15pt}
+{}
+
+% ------------------------------------------------
+% Document Begins
+% ------------------------------------------------
+\begin{document}
+
+% Title Page
+\input{chapters/01_title}
+
+% Roman page numbering for front matter
+\pagenumbering{roman}
+
+\tableofcontents
+\listoffigures
+\listoftables
+
+\clearpage
+
+% Arabic numbering for main content
+\pagenumbering{arabic}
+
+\input{chapters/02_executive_summary}
+\input{chapters/03_problem_statement}
+\input{chapters/04_objectives}
+\input{chapters/05_dataset}
+\input{chapters/06_methodology}
+\input{chapters/07_eda}
+\input{chapters/08_sql}
+\input{chapters/09_dashboard}
+\input{chapters/10_statistics}
+\input{chapters/11_machine_learning}
+\input{chapters/12_recommendations}
+\input{chapters/13_limitations}
+\input{chapters/14_future_scope}
+\input{chapters/15_conclusion}
+
+% References
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}
