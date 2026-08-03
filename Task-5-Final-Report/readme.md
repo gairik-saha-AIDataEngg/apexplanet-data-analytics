@@ -25,30 +25,8 @@ The report has been developed using **LaTeX** to ensure professional formatting,
 Task-5-Final-Report/
 │
 ├── report.tex
-├── references.bib
 │
-├── chapters/
-│   ├── 01_title.tex
-│   ├── 02_executive_summary.tex
-│   ├── 03_problem_statement.tex
-│   ├── 04_objectives.tex
-│   ├── 05_dataset.tex
-│   ├── 06_methodology.tex
-│   ├── 07_eda.tex
-│   ├── 08_sql.tex
-│   ├── 09_dashboard.tex
-│   ├── 10_statistics.tex
-│   ├── 11_machine_learning.tex
-│   ├── 12_recommendations.tex
-│   ├── 13_limitations.tex
-│   ├── 14_future_scope.tex
-│   └── 15_conclusion.tex
-│
-├── images/
-│
-├── assets/
-│
-├── report.pdf
+├── ApexPlanet_Data_Analytics_Final_Report.pdf.pdf
 ├── README.md
 └── .gitignore
 ```
