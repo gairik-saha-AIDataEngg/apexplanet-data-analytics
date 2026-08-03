@@ -121,7 +121,7 @@ This project is part of **Task 3** of the ApexPlanet Data Analytics Internship. 
 
 ## Tools & Technologies
 
-- Python 3.x
+- Python 3.13
 - Pandas
 - NumPy
 - Matplotlib
@@ -210,14 +210,14 @@ Task-3-PowerBI/
 ├── dashboard/
 │   └── Supermarket_Dashboard.pbix
 ├── data/
-└── Python-Visualization/
-    ├── notebooks/
-    │   └── Advanced_Visualization.ipynb
-    ├── html/
-    │   ├── interactive_line_chart.html
-    │   ├── interactive_bar_chart.html
-    │   ├── interactive_scatter_plot.html
-    │   └── interactive_dashboard.html
+|── Python-Visualization/
+|   ├── notebooks/
+|   │   └── Advanced_Visualization.ipynb
+|   ├── html/
+|   ├── interactive_line_chart.html
+|   ├── interactive_bar_chart.html
+|   ├── interactive_scatter_plot.html
+|   └── interactive_dashboard.html
 ├── screenshots/
 ├── README.md
 ├── .gitignore
